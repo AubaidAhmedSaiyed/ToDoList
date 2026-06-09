@@ -1,5 +1,5 @@
 const STORAGE_KEY = 'taskpad_tasks';
-
+let a;
 let tasks = [];
 let filter = 'all';
 
